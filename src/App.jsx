@@ -9,7 +9,7 @@ function App() {
     <>
     <MainTitle />
     <FunnyIntro/>
-    <div className='border-black border-2 ml-6 mr-6'>
+    <div className='ml-6 mr-6'>
       <BodySection/>
       <FooterSection/>
     </div>

@@ -19,7 +19,17 @@ export default {
       fontFamily: {
         fell: ['"IM Fell English"', 'serif'],
         caslon: ['"Libre Caslon Text"', 'serif'],
-      }
+      },
+      fontSize:{
+        '6xl': '4rem',
+        '7xl': '5rem',
+        '8xl': '6rem',
+        '9xl': '7rem',
+        '12xl': '10rem'
+      },
+      textShadow: {
+        outline: '2px 2px 0 #c00, -2px -2px 0 #c00', // red outline/shade
+      },
     },
   },
   plugins: [],

@@ -6,9 +6,11 @@ import Books from './Books'
 const Hobbies = () => {
   return (
     <>
-        <Model/>
-        <Photography/>
-        <Books/>
+        <div className='mt-6'>
+          <Model/>
+          <Photography/>
+          <Books/>
+        </div>
     </>
   )
 }
